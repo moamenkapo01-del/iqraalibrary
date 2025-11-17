@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة اقرأ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="شعار مكتبة اقرأ" class="logo">
+    <h1>مكتبة اقرأ — خدمة كتابة 24 ساعة</h1>
+    <p>طباعة — تصوير — ألوان — مستلزمات مدرسية ومكتبية</p>
+</header>
+
+<nav>
+    <a href="#services">الخدمات</a>
+    <a href="#products">المنتجات</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<section id="services" class="section">
+    <h2>خدمات المكتبة</h2>
+    <ul>
+        <li>✍️ كتابة على مدار 24 ساعة</li>
+        <li>🖨️ طباعة أبيض وأسود</li>
+        <li>🖨️ طباعة ألوان</li>
+        <li>📄 تصوير مستندات</li>
+        <li>📚 تجهيز مذكرات وبحوث</li>
+    </ul>
+</section>
+
+<section id="products" class="section">
+    <h2>منتجات الأدوات المكتبية</h2>
+    <ul>
+        <li>✏️ أقلام</li>
+        <li>📘 كشاكيل</li>
+        <li>📒 كراريس</li>
+        <li>🧱 صلصال</li>
+        <li>📄 ورق تصوير</li>
+    </ul>
+</section>
+
+<section id="contact" class="section">
+    <h2>تواصل معنا</h2>
+
+    <p>📍 العنوان: شارع عبدالعال شعبان – الفرنواني – شبرا الخيمة أول</p>
+    <p>📞 واتساب: <a href="https://wa.me/201205817614" target="_blank">01205817614</a></p>
+    <p>📘 صفحة فيسبوك: 
+        <a href="https://www.facebook.com/profile.php?id=61584094222224" target="_blank">
+            اضغط هنا
+        </a>
+    </p>
+
+    <br>
+
+    <a class="btn" href="https://wa.me/201205817614" target="_blank">تواصل عبر واتساب</a>
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61584094222224" target="_blank">فيسبوك</a>
+</section>
+
+<footer>
+    <p>© 2025 مكتبة اقرأ — جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
